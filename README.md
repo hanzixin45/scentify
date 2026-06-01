@@ -68,6 +68,7 @@ python -m http.server 8080
 # Open browser and navigate to
 # http://localhost:8080
 ```
+Open with this website: https://hanzixin45.github.io/scentify/
 
 ---
 
